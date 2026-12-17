@@ -1,0 +1,307 @@
+
+{
+  "title": "Fotografický kvíz - Level 2 (Střední)",
+  "age": "10-15",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Co se stane při zvýšení hodnoty ISO?",
+      "options": ["Fotografie bude světlejší, ale může obsahovat více šumu", "Zvětší se hloubka ostrosti", "Změní se ohnisková vzdálenost"],
+      "correct": 0
+    },
+    {
+      "id": 2,
+      "question": "Co označuje clonové číslo f/2.8?",
+      "options": ["Velikost snímače", "Poměr ohniskové vzdálenosti k průměru vstupní pupily", "Rychlost závěrky"],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "question": "Jaký čas závěrky je vhodnější pro fotografování rychle běžícího zvířete?",
+      "options": ["1/30 s", "1/60 s", "1/1000 s"],
+      "correct": 2
+    },
+    {
+      "id": 4,
+      "question": "Co ovlivňuje hloubku ostrosti fotografie?",
+      "options": ["Clona, ohnisková vzdálenost a vzdálenost od objektu", "Pouze hodnota ISO", "Pouze rozlišení snímače"],
+      "correct": 0
+    },
+    {
+      "id": 5,
+      "question": "Co je formát RAW?",
+      "options": ["Fotografie s maximální kompresí", "Soubor obsahující nezpracovaná obrazová data ze snímače", "Formát pouze pro černobílé fotografie"],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "question": "K čemu slouží vyvážení bílé?",
+      "options": ["Ke zvýšení ostrosti", "K odstranění šumu", "Ke správnému podání barev při různém osvětlení"],
+      "correct": 2
+    },
+    {
+      "id": 7,
+      "question": "Jaký zorný úhel poskytuje objektiv 200 mm oproti objektivu 50 mm na stejném fotoaparátu?",
+      "options": ["Užší zorný úhel a větší přiblížení", "Širší zorný úhel", "Stejný zorný úhel"],
+      "correct": 0
+    },
+    {
+      "id": 8,
+      "question": "K čemu slouží histogram?",
+      "options": ["K automatickému zaostření", "K zobrazení rozložení jasových hodnot fotografie", "K měření ohniskové vzdálenosti"],
+      "correct": 1
+    },
+    {
+      "id": 9,
+      "question": "Co označuje pojem bokeh?",
+      "options": ["Typ fotografického snímače", "Techniku fotografování s dlouhým časem", "Vzhled rozostřených oblastí mimo rovinu ostrosti"],
+      "correct": 2
+    },
+    {
+      "id": 10,
+      "question": "Jaký objektiv je nejvhodnější pro fotografování drobných detailů hmyzu?",
+      "options": ["Makroobjektiv", "Fisheye objektiv", "Širokoúhlý objektiv"],
+      "correct": 0
+    },
+    {
+      "id": 11,
+      "question": "Co znamená zlatý řez v kompozici?",
+      "options": ["Použití zlatého barevného filtru", "Rozdělení obrazu podle estetických proporcí", "Fotografování pouze při západu slunce"],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "question": "Jaký je hlavní účel stativu?",
+      "options": ["Zvýšení světelnosti objektivu", "Změna barev fotografie", "Stabilizace fotoaparátu a omezení chvění"],
+      "correct": 2
+    },
+    {
+      "id": 13,
+      "question": "Co znamená zkratka AF?",
+      "options": ["Automatické ostření", "Automatická expozice", "Digitální filtr"],
+      "correct": 0
+    },
+    {
+      "id": 14,
+      "question": "Který objektiv je vhodnější pro fotografování rozsáhlé krajiny?",
+      "options": ["Teleobjektiv 300 mm", "Širokoúhlý objektiv", "Makroobjektiv"],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "question": "Co se stane při použití kratšího času závěrky?",
+      "options": ["Pohyb bude více rozmazaný", "Zvýší se hloubka ostrosti", "Pohyb bude lépe zmrazen"],
+      "correct": 2
+    },
+    {
+      "id": 16,
+      "question": "Co je expozice?",
+      "options": ["Množství světla dopadajícího na snímač během pořízení fotografie", "Velikost paměťové karty", "Počet megapixelů"],
+      "correct": 0
+    },
+    {
+      "id": 17,
+      "question": "K čemu slouží sluneční clona na objektivu?",
+      "options": ["Ke zvýšení ISO", "K omezení nežádoucího bočního světla a odlesků", "K automatickému ostření"],
+      "correct": 1
+    },
+    {
+      "id": 18,
+      "question": "Jaký poměr stran má běžná fotografie pořízená na většině digitálních fotoaparátů?",
+      "options": ["1:1", "16:9", "3:2"],
+      "correct": 2
+    },
+    {
+      "id": 19,
+      "question": "Co je přeexponovaná fotografie?",
+      "options": ["Příliš světlá fotografie se ztrátou detailů ve světlých místech", "Příliš tmavá fotografie", "Fotografie s příliš velkou hloubkou ostrosti"],
+      "correct": 0
+    },
+    {
+      "id": 20,
+      "question": "Co je podexponovaná fotografie?",
+      "options": ["Fotografie s příliš sytými barvami", "Příliš tmavá fotografie kvůli nedostatku světla", "Fotografie s rozmazaným pozadím"],
+      "correct": 1
+    },
+    {
+      "id": 21,
+      "question": "Co znamená ohnisková vzdálenost objektivu?",
+      "options": ["Vzdálenost fotoaparátu od fotografovaného člověka", "Délku objektivu v centimetrech", "Optickou vzdálenost mezi hlavní rovinou objektivu a ohniskem při zaostření na nekonečno"],
+      "correct": 2
+    },
+    {
+      "id": 22,
+      "question": "Které světlo je obvykle nejvhodnější pro jemné portrétní fotografie?",
+      "options": ["Měkké rozptýlené světlo", "Tvrdé přímé polední slunce", "Pouze světlo z blesku"],
+      "correct": 0
+    },
+    {
+      "id": 23,
+      "question": "Co je silueta ve fotografii?",
+      "options": ["Fotografie s vysokým kontrastem barev", "Tmavý obrys objektu proti světlejšímu pozadí", "Fotografie bez stínů"],
+      "correct": 1
+    },
+    {
+      "id": 24,
+      "question": "Jaký je účel pravidla třetin?",
+      "options": ["Zvýšení rozlišení snímku", "Zajištění správné expozice", "Pomoc při rozmístění hlavních prvků v kompozici"],
+      "correct": 2
+    },
+    {
+      "id": 25,
+      "question": "Co je digitální zoom?",
+      "options": ["Zvětšení výřezu obrazu softwarovým zpracováním", "Fyzické prodloužení objektivu", "Změna velikosti snímače"],
+      "correct": 0
+    },
+    {
+      "id": 26,
+      "question": "Co je optický zoom?",
+      "options": ["Digitální doostření fotografie", "Změna ohniskové vzdálenosti optickou soustavou objektivu", "Zvýšení rozlišení fotografie"],
+      "correct": 1
+    },
+    {
+      "id": 27,
+      "question": "Co znamená pojem perspektiva ve fotografii?",
+      "options": ["Barevné podání fotografie", "Míra digitálního šumu", "Způsob, jakým se objekty jeví prostorově podle polohy fotoaparátu"],
+      "correct": 2
+    },
+    {
+      "id": 28,
+      "question": "Co je protisvětlo?",
+      "options": ["Světlo přicházející ze směru za fotografovaným objektem", "Světlo dopadající přímo na fotoaparát zezadu", "Umělé světlo z blesku"],
+      "correct": 0
+    },
+    {
+      "id": 29,
+      "question": "Co způsobuje pohybové rozmazání?",
+      "options": ["Příliš vysoké rozlišení", "Pohyb objektu nebo fotoaparátu během expozice", "Příliš široký objektiv"],
+      "correct": 1
+    },
+    {
+      "id": 30,
+      "question": "Co znamená pojem sériové snímání?",
+      "options": ["Fotografování pouze do formátu RAW", "Pořízení jediné fotografie s dlouhou expozicí", "Pořizování více fotografií rychle za sebou"],
+      "correct": 2
+    },
+    {
+      "id": 31,
+      "question": "Jaký je hlavní rozdíl mezi JPEG a RAW?",
+      "options": ["RAW uchovává více původních obrazových dat pro následné úpravy", "JPEG vždy obsahuje více dat", "RAW je pouze černobílý formát"],
+      "correct": 0
+    },
+    {
+      "id": 32,
+      "question": "Co znamená pojem vinětace?",
+      "options": ["Zvýšení ostrosti ve středu snímku", "Ztmavnutí rohů fotografie oproti středu", "Změna barevného odstínu fotografie"],
+      "correct": 1
+    },
+    {
+      "id": 33,
+      "question": "K čemu slouží externí blesk?",
+      "options": ["Ke zvětšení hloubky ostrosti", "K automatickému výběru kompozice", "K dodatečnému osvětlení fotografované scény"],
+      "correct": 2
+    },
+    {
+      "id": 34,
+      "question": "Co je makrofotografie?",
+      "options": ["Fotografování velmi malých objektů ve velkém měřítku", "Fotografování rozsáhlých krajin", "Fotografování pouze portrétů"],
+      "correct": 0
+    },
+    {
+      "id": 35,
+      "question": "Co označuje světelnost objektivu?",
+      "options": ["Jeho hmotnost", "Schopnost propouštět světlo, vyjádřená maximálním clonovým otvorem", "Počet optických členů"],
+      "correct": 1
+    },
+    {
+      "id": 36,
+      "question": "Co se stane při otevření clony z f/8 na f/2.8?",
+      "options": ["Na snímač dopadne méně světla", "Zvýší se ohnisková vzdálenost", "Na snímač dopadne více světla"],
+      "correct": 2
+    },
+    {
+      "id": 37,
+      "question": "Která část fotoaparátu zachycuje světlo a převádí ho na obrazová data?",
+      "options": ["Obrazový snímač", "Hledáček", "Paměťová karta"],
+      "correct": 0
+    },
+    {
+      "id": 38,
+      "question": "Co znamená kompozice fotografie?",
+      "options": ["Úprava barev v počítači", "Způsob uspořádání prvků v obraze", "Nastavení citlivosti ISO"],
+      "correct": 1
+    },
+    {
+      "id": 39,
+      "question": "Co je panoramatická fotografie?",
+      "options": ["Fotografie s velmi malou hloubkou ostrosti", "Fotografie pořízená pouze na výšku", "Širokoúhlý obraz zachycující rozsáhlou scénu"],
+      "correct": 2
+    },
+    {
+      "id": 40,
+      "question": "Jaký vliv má fotografování z nízkého úhlu?",
+      "options": ["Může způsobit, že objekty působí vyšší nebo mohutnější", "Vždy odstraní perspektivní zkreslení", "Zvýší světelnost objektivu"],
+      "correct": 0
+    },
+    {
+      "id": 41,
+      "question": "Co je kontinuální automatické ostření?",
+      "options": ["Fotoaparát zaostří pouze jednou", "Fotoaparát průběžně upravuje zaostření při pohybu objektu", "Fotoaparát zaostřuje pouze ručně"],
+      "correct": 1
+    },
+    {
+      "id": 42,
+      "question": "K čemu slouží mřížka v hledáčku nebo na displeji?",
+      "options": ["K měření ISO", "K zobrazení histogramu", "K usnadnění kompozice a zarovnání horizontu"],
+      "correct": 2
+    },
+    {
+      "id": 43,
+      "question": "Co znamená pojem barevná teplota světla?",
+      "options": ["Charakter barevného odstínu světla, obvykle vyjádřený v kelvinech", "Teplotu snímače během expozice", "Teplotu okolního vzduchu"],
+      "correct": 0
+    },
+    {
+      "id": 44,
+      "question": "Jaký efekt může vytvořit fotografování při zlaté hodince?",
+      "options": ["Tvrdé bílé světlo bez stínů", "Teplé měkké světlo s dlouhými stíny", "Úplnou tmu bez barev"],
+      "correct": 1
+    },
+    {
+      "id": 45,
+      "question": "Co znamená pojem šum ve fotografii?",
+      "options": ["Zvuk vydávaný závěrkou", "Pohyb objektivu při zoomování", "Náhodné obrazové odchylky připomínající zrno"],
+      "correct": 2
+    },
+    {
+      "id": 46,
+      "question": "Který formát je vhodný pro ukládání fotografií s průhledností?",
+      "options": ["PNG", "JPEG", "BMP bez alfa kanálu"],
+      "correct": 0
+    },
+    {
+      "id": 47,
+      "question": "Co je zrcadlový fotoaparát?",
+      "options": ["Fotoaparát bez objektivu", "Fotoaparát využívající zrcadlo k vedení obrazu do optického hledáčku", "Fotoaparát fotografující pouze na film"],
+      "correct": 1
+    },
+    {
+      "id": 48,
+      "question": "Co označuje pojem full-frame?",
+      "options": ["Fotoaparát s nejvyšším možným rozlišením", "Fotoaparát s výměnným bleskem", "Formát snímače o velikosti přibližně 36 × 24 mm"],
+      "correct": 2
+    },
+    {
+      "id": 49,
+      "question": "Jaký je účel korekce expozice?",
+      "options": ["Ruční zesvětlení nebo ztmavení snímku oproti automaticky navržené expozici", "Změna ohniskové vzdálenosti", "Změna poměru stran fotografie"],
+      "correct": 0
+    },
+    {
+      "id": 50,
+      "question": "Co je technika panning?",
+      "options": ["Fotografování bez pohybu fotoaparátu", "Sledování pohybujícího se objektu fotoaparátem během expozice", "Skládání několika fotografií do panoramatu"],
+      "correct": 1
+    }
+  ]
+}
