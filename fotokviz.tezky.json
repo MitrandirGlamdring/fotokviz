@@ -1,0 +1,307 @@
+
+{
+  "title": "Fotografický kvíz - Level 3 (Těžký)",
+  "age": "10-15",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Co je difrakce světla v optice?",
+      "options": ["Zesílení barev při vysokém ISO", "Ohyb světla, který může při silném zaclonění snižovat ostrost", "Odraz světla od snímače"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "question": "Jaký zorný úhel odpovídá objektivu 50 mm na fotoaparátu s crop faktorem 1,5 oproti full-frame?",
+      "options": ["Přibližně jako 35mm objektiv", "Přibližně jako 100mm objektiv", "Přibližně jako 75mm objektiv"],
+      "correct": 2
+    },
+    {
+      "id": 3,
+      "question": "Co je chromatická aberace?",
+      "options": ["Barevné lemy vznikající kvůli rozdílnému lomu vlnových délek světla", "Ztráta detailů při vysokém ISO", "Nerovnoměrné osvětlení snímače"],
+      "correct": 0
+    },
+    {
+      "id": 4,
+      "question": "Co označuje dynamický rozsah snímače?",
+      "options": ["Maximální počet fotografií za sekundu", "Rozsah jasových hodnot od nejtmavších po nejsvětlejší, které snímač dokáže zaznamenat", "Rozsah ohniskových vzdáleností objektivu"],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "question": "Co je efekt rolling shutter?",
+      "options": ["Rozmazání způsobené špatným zaostřením", "Zkreslení způsobené odrazem světla", "Zkreslení pohybujících se objektů při postupném načítání řádků snímače"],
+      "correct": 2
+    },
+    {
+      "id": 6,
+      "question": "Co je hyperfokální vzdálenost?",
+      "options": ["Vzdálenost zaostření, při které sahá přijatelná hloubka ostrosti přibližně od poloviny této vzdálenosti až do nekonečna", "Nejkratší vzdálenost, na kterou lze objektiv zaostřit", "Vzdálenost mezi objektivem a snímačem"],
+      "correct": 0
+    },
+    {
+      "id": 7,
+      "question": "Co je focus stacking?",
+      "options": ["Fotografování stejného objektu různými objektivy", "Složení několika snímků zaostřených na různé vzdálenosti do jednoho snímku s větší hloubkou ostrosti", "Zvýšení citlivosti snímače"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "question": "Jak funguje polarizační filtr?",
+      "options": ["Zvyšuje rozlišení snímače", "Zkracuje ohniskovou vzdálenost", "Propouští světlo s určitým směrem polarizace a může omezit odlesky"],
+      "correct": 2
+    },
+    {
+      "id": 9,
+      "question": "Co znamená pojem barevná hloubka 14 bitů?",
+      "options": ["Každý barevný kanál může mít až 16 384 různých hodnot", "Fotografie obsahuje přesně 14 barev", "Snímač má 14 megapixelů"],
+      "correct": 0
+    },
+    {
+      "id": 10,
+      "question": "Co je moaré ve fotografii?",
+      "options": ["Rozmazání způsobené pohybem", "Rušivé vzory vznikající při snímání jemných pravidelných struktur", "Ztmavení rohů fotografie"],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "question": "Co je efekt rolling shutter nejčastěji způsoben?",
+      "options": ["Použitím vysokého clonového čísla", "Nesprávným vyvážením bílé", "Postupným načítáním jednotlivých řádků snímače"],
+      "correct": 2
+    },
+    {
+      "id": 12,
+      "question": "Jaký je rozdíl mezi mechanickou a elektronickou závěrkou?",
+      "options": ["Mechanická používá fyzické lamely, elektronická řídí expozici elektronicky", "Mechanická funguje pouze v noci", "Elektronická vždy používá blesk"],
+      "correct": 0
+    },
+    {
+      "id": 13,
+      "question": "Co je chrominance v digitálním obrazu?",
+      "options": ["Jasová informace obrazu", "Informace o barevné složce obrazu", "Informace o prostorovém rozlišení"],
+      "correct": 1
+    },
+    {
+      "id": 14,
+      "question": "Co označuje luminance?",
+      "options": ["Ohniskovou vzdálenost objektivu", "Barevnou sytost", "Jasovou složku obrazu"],
+      "correct": 2
+    },
+    {
+      "id": 15,
+      "question": "Jaký je hlavní rozdíl mezi RGB a CMYK?",
+      "options": ["RGB je aditivní barevný model, CMYK je subtraktivní", "RGB se používá pouze pro tisk", "CMYK obsahuje pouze červenou a modrou"],
+      "correct": 0
+    },
+    {
+      "id": 16,
+      "question": "Co je barevný prostor sRGB?",
+      "options": ["Typ fotografického snímače", "Standardizovaný barevný prostor používaný zejména pro web a běžné displeje", "Formát pro ukládání RAW souborů"],
+      "correct": 1
+    },
+    {
+      "id": 17,
+      "question": "Co znamená pojem clipping ve fotografii?",
+      "options": ["Oříznutí fotografie na menší rozměr", "Změnu barevného profilu", "Ztrátu obrazových detailů kvůli dosažení limitů jasu nebo signálu"],
+      "correct": 2
+    },
+    {
+      "id": 18,
+      "question": "Co je expoziční bracketing?",
+      "options": ["Pořízení několika snímků s různými hodnotami expozice", "Fotografování pouze s bleskem", "Ruční ostření při každém snímku"],
+      "correct": 0
+    },
+    {
+      "id": 19,
+      "question": "K čemu se používá technika HDR?",
+      "options": ["Ke zvýšení ohniskové vzdálenosti", "Ke spojení informací z různě exponovaných snímků pro zachycení širšího rozsahu jasů", "K odstranění chromatické aberace"],
+      "correct": 1
+    },
+    {
+      "id": 20,
+      "question": "Co je efekt focus breathing?",
+      "options": ["Změna barev při zaostřování", "Zvýšení šumu při automatickém ostření", "Změna zorného úhlu objektivu při přeostřování"],
+      "correct": 2
+    },
+    {
+      "id": 21,
+      "question": "Co označuje pojem pixel pitch?",
+      "options": ["Vzdálenost mezi středy sousedních pixelů na snímači", "Počet fotografií za sekundu", "Velikost obrazového souboru"],
+      "correct": 0
+    },
+    {
+      "id": 22,
+      "question": "Co je Bayerova maska?",
+      "options": ["Typ stabilizace obrazu", "Barevná filtrační mozaika nad snímačem, která umožňuje zaznamenávat barevnou informaci", "Systém automatického ostření"],
+      "correct": 1
+    },
+    {
+      "id": 23,
+      "question": "Co je demosaicing?",
+      "options": ["Odstranění šumu z fotografie", "Komprese obrazového souboru", "Výpočet barevných hodnot jednotlivých pixelů z dat barevné filtrační mozaiky"],
+      "correct": 2
+    },
+    {
+      "id": 24,
+      "question": "Jaký je hlavní rozdíl mezi optickou a digitální stabilizací obrazu?",
+      "options": ["Optická stabilizace kompenzuje chvění pomocí pohybu optických členů nebo snímače, digitální pomocí elektronického zpracování", "Digitální stabilizace vždy používá stativ", "Optická stabilizace zvyšuje počet megapixelů"],
+      "correct": 0
+    },
+    {
+      "id": 25,
+      "question": "Co je difuzér světla?",
+      "options": ["Filtr zvyšující kontrast", "Pomůcka změkčující světlo jeho rozptýlením", "Zařízení pro automatické ostření"],
+      "correct": 1
+    },
+    {
+      "id": 26,
+      "question": "Co znamená pojem inverzní čtvercový zákon u světla?",
+      "options": ["Světlo se šíří pouze v přímce", "Intenzita světla roste se vzdáleností", "Intenzita světla klesá s druhou mocninou vzdálenosti od bodového zdroje"],
+      "correct": 2
+    },
+    {
+      "id": 27,
+      "question": "Co se stane s intenzitou světla z bodového zdroje při zdvojnásobení vzdálenosti?",
+      "options": ["Klesne přibližně na čtvrtinu", "Klesne na polovinu", "Zůstane stejná"],
+      "correct": 0
+    },
+    {
+      "id": 28,
+      "question": "Co označuje pojem spektrální citlivost snímače?",
+      "options": ["Schopnost snímače zaostřit", "Závislost citlivosti snímače na vlnové délce světla", "Maximální rychlost závěrky"],
+      "correct": 1
+    },
+    {
+      "id": 29,
+      "question": "Která barva světla má nejkratší vlnovou délku ve viditelném spektru?",
+      "options": ["Červená", "Zelená", "Fialová"],
+      "correct": 2
+    },
+    {
+      "id": 30,
+      "question": "Jaká je přibližná vlnová délka zeleného světla?",
+      "options": ["Přibližně 550 nm", "Přibližně 900 nm", "Přibližně 100 nm"],
+      "correct": 0
+    },
+    {
+      "id": 31,
+      "question": "Co je infračervená fotografie?",
+      "options": ["Fotografování pouze za použití blesku", "Fotografování využívající infračervené záření", "Fotografování při velmi vysokém ISO"],
+      "correct": 1
+    },
+    {
+      "id": 32,
+      "question": "Co je hvězdicový efekt u světelných zdrojů?",
+      "options": ["Barevné rozdělení světla", "Rozmazání způsobené pohybem", "Paprsčité paprsky kolem bodových světelných zdrojů při zaclonění objektivu"],
+      "correct": 2
+    },
+    {
+      "id": 33,
+      "question": "Jak ovlivňuje počet lamel clony vzhled hvězdicového efektu?",
+      "options": ["Počet a uspořádání lamel ovlivňuje počet a vzhled paprsků", "Nemá na něj žádný vliv", "Určuje pouze barevnou teplotu"],
+      "correct": 0
+    },
+    {
+      "id": 34,
+      "question": "Co je tilt-shift objektiv?",
+      "options": ["Objektiv určený pouze pro makrofotografii", "Objektiv umožňující naklánění a posouvání optické soustavy pro kontrolu perspektivy a roviny ostrosti", "Objektiv s automatickým bleskem"],
+      "correct": 1
+    },
+    {
+      "id": 35,
+      "question": "K čemu slouží funkce lens correction při úpravě fotografie?",
+      "options": ["Ke zvýšení ISO", "Ke změně rozlišení snímače", "Ke korekci optických vad objektivu, například zkreslení a vinětace"],
+      "correct": 2
+    },
+    {
+      "id": 36,
+      "question": "Co je geometrické zkreslení objektivu typu soudkovité zkreslení?",
+      "options": ["Přímé linie se zejména u okrajů obrazu jeví prohnuté směrem ven", "Rohy fotografie jsou tmavší", "Objekt je rozmazaný kvůli pohybu"],
+      "correct": 0
+    },
+    {
+      "id": 37,
+      "question": "Co označuje poduškovité zkreslení?",
+      "options": ["Ztmavení rohů snímku", "Přímé linie se jeví prohnuté směrem dovnitř", "Barevné lemy kolem hran"],
+      "correct": 1
+    },
+    {
+      "id": 38,
+      "question": "Co je astigmatismus jako optická vada?",
+      "options": ["Zvýšení kontrastu", "Nerovnoměrné podání barev", "Různé zaostření světelných paprsků v různých rovinách"],
+      "correct": 2
+    },
+    {
+      "id": 39,
+      "question": "Co znamená pojem flare?",
+      "options": ["Nežádoucí odlesky a závoje způsobené světlem uvnitř objektivu", "Ztrátu ostrosti kvůli vysokému ISO", "Přesné automatické ostření"],
+      "correct": 0
+    },
+    {
+      "id": 40,
+      "question": "Jak lze omezit nežádoucí odlesky způsobené přímým světlem v objektivu?",
+      "options": ["Zvýšením ISO", "Použitím sluneční clony a vhodnou změnou polohy fotoaparátu", "Použitím delší ohniskové vzdálenosti vždy"],
+      "correct": 1
+    },
+    {
+      "id": 41,
+      "question": "Co znamená pojem ekvivalentní ohnisková vzdálenost?",
+      "options": ["Skutečnou délku objektivu v milimetrech", "Vzdálenost objektivu od snímače", "Ohniskovou vzdálenost přepočítanou podle crop faktoru pro srovnání zorného úhlu"],
+      "correct": 2
+    },
+    {
+      "id": 42,
+      "question": "Jaký je rozdíl mezi objektivem typu prime a zoom?",
+      "options": ["Prime má pevnou ohniskovou vzdálenost, zoom umožňuje její změnu", "Prime má vždy automatické ostření", "Zoom má vždy lepší světelnost"],
+      "correct": 0
+    },
+    {
+      "id": 43,
+      "question": "Co je telekonvertor?",
+      "options": ["Filtr pro změnu barev", "Optický člen prodlužující efektivní ohniskovou vzdálenost objektivu", "Pomůcka pro stabilizaci stativu"],
+      "correct": 1
+    },
+    {
+      "id": 44,
+      "question": "Jaký je obvyklý důsledek použití telekonvertoru 2×?",
+      "options": ["Zdvojnásobení světelnosti objektivu", "Zkrácení ohniskové vzdálenosti na polovinu", "Zdvojnásobení ohniskové vzdálenosti a ztráta přibližně dvou clonových stupňů světla"],
+      "correct": 2
+    },
+    {
+      "id": 45,
+      "question": "Co je pixel binning?",
+      "options": ["Sloučení informací z více sousedních pixelů do jednoho výsledného obrazového bodu", "Zvětšení objektivu", "Automatické odstranění chromatické aberace"],
+      "correct": 0
+    },
+    {
+      "id": 46,
+      "question": "Co je astrofotografie?",
+      "options": ["Fotografování pouze při západu slunce", "Fotografování astronomických objektů a jevů na obloze", "Fotografování mikroskopických organismů"],
+      "correct": 1
+    },
+    {
+      "id": 47,
+      "question": "Proč se při fotografování hvězd často používá dlouhá expozice?",
+      "options": ["Aby se zvětšila fyzická velikost snímače", "Aby se automaticky změnila ohnisková vzdálenost", "Aby snímač zachytil více světla z velmi slabých objektů"],
+      "correct": 2
+    },
+    {
+      "id": 48,
+      "question": "Co je metoda ETTR při fotografování?",
+      "options": ["Záměrné umístění expozice co nejvíce doprava v histogramu bez nežádoucího přepalu důležitých světel", "Fotografování vždy s nejnižším ISO", "Záměrné podexponování všech snímků"],
+      "correct": 0
+    },
+    {
+      "id": 49,
+      "question": "Co znamená pojem focus peaking?",
+      "options": ["Automatické odstranění šumu", "Zvýraznění hran, které jsou v obraze zaostřené", "Automatické zvýšení kontrastu"],
+      "correct": 1
+    },
+    {
+      "id": 50,
+      "question": "Co je technika light painting?",
+      "options": ["Fotografování pouze při denním světle", "Malování barev na hotovou fotografii v počítači", "Vytváření světelných stop pohybem světelného zdroje během dlouhé expozice"],
+      "correct": 2
+    }
+  ]
+}
