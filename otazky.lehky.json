@@ -1,0 +1,306 @@
+{
+  "title": "Fotografický kvíz - Level 1 (Jednoduchý)",
+  "age": "10-15",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Co je fotografie?",
+      "options": ["Druh hudby", "Druh kresby", "Záznam obrazu pomocí světla"],
+      "correct": 2
+    },
+    {
+      "id": 2,
+      "question": "Kdo vytváří fotografie?",
+      "options": ["Fotograf", "Spisovatel", "Herec"],
+      "correct": 0
+    },
+    {
+      "id": 3,
+      "question": "Co používáme k focení?",
+      "options": ["Mikrofon", "Fotoaparát", "Reproduktor"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "question": "Co potřebuje fotografie ke vzniku?",
+      "options": ["Světlo", "Zvuk", "Vůni"],
+      "correct": 0
+    },
+    {
+      "id": 5,
+      "question": "Co je objektiv?",
+      "options": ["Baterie fotoaparátu", "Tlačítko mazání fotek", "Část fotoaparátu zachytávající světlo"],
+      "correct": 2
+    },
+    {
+      "id": 6,
+      "question": "Co znamená zaostřit?",
+      "options": ["Nastavit ostrý obraz objektu", "Změnit barvu fotografie", "Zvětšit fotografii"],
+      "correct": 0
+    },
+    {
+      "id": 7,
+      "question": "Co je portrét?",
+      "options": ["Fotka domu", "Fotka člověka", "Fotka jídla"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "question": "Co je krajina na fotografii?",
+      "options": ["Fotografie přírody nebo prostředí", "Fotografie zvířete", "Fotografie fotoaparátu"],
+      "correct": 0
+    },
+    {
+      "id": 9,
+      "question": "Co dělá blesk?",
+      "options": ["Přibližuje obraz", "Ukládá fotografie", "Přidává světlo při focení"],
+      "correct": 2
+    },
+    {
+      "id": 10,
+      "question": "Co se stane při pohybu fotoaparátu během focení?",
+      "options": ["Fotka může být rozmazaná", "Fotka bude hlasitější", "Fotka bude větší"],
+      "correct": 0
+    },
+    {
+      "id": 11,
+      "question": "Co je zoom?",
+      "options": ["Nabíjení fotoaparátu", "Přiblížení obrazu", "Úprava zvuku"],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "question": "Jaká barva vznikne smícháním modré a žluté?",
+      "options": ["Fialová", "Červená", "Zelená"],
+      "correct": 2
+    },
+    {
+      "id": 13,
+      "question": "Co fotograf kontroluje před focením?",
+      "options": ["Kompozici a pozadí", "Teplotu fotoaparátu", "Výrobní číslo"],
+      "correct": 0
+    },
+    {
+      "id": 14,
+      "question": "Co je kompozice?",
+      "options": ["Typ baterie", "Rozložení prvků na fotografii", "Cena fotoaparátu"],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "question": "Co je paměťová karta?",
+      "options": ["Druh blesku", "Místo pro ukládání fotografií", "Objektiv"],
+      "correct": 1
+    },
+    {
+      "id": 16,
+      "question": "Jaká fotografie vznikne bez světla?",
+      "options": ["Velmi tmavá nebo žádná", "Barevnější", "Vždy ostrá"],
+      "correct": 0
+    },
+    {
+      "id": 17,
+      "question": "Proč fotografové hledají zajímavý úhel?",
+      "options": ["Aby šetřili baterii", "Aby byl fotoaparát lehčí", "Aby byla fotografie zajímavější"],
+      "correct": 2
+    },
+    {
+      "id": 18,
+      "question": "Co znamená černobílá fotografie?",
+      "options": ["Fotografie bez fotoaparátu", "Fotografie bez světla", "Fotografie pouze v odstínech šedé"],
+      "correct": 2
+    },
+    {
+      "id": 19,
+      "question": "Co je selfie?",
+      "options": ["Fotografie sebe sama", "Fotka krajiny", "Fotka zvířete"],
+      "correct": 0
+    },
+    {
+      "id": 20,
+      "question": "Co ovlivňuje náladu fotografie?",
+      "options": ["Jen značka fotoaparátu", "Světlo, barvy a kompozice", "Pouze velikost displeje"],
+      "correct": 1
+    },
+    {
+      "id": 21,
+      "question": "K čemu slouží stativ?",
+      "options": ["K upevnění fotoaparátu", "K nabíjení", "K úpravě barev"],
+      "correct": 0
+    },
+    {
+      "id": 22,
+      "question": "Co je filtr u fotografie?",
+      "options": ["Úprava vzhledu fotografie", "Část baterie", "Druh objektivu"],
+      "correct": 0
+    },
+    {
+      "id": 23,
+      "question": "Proč fotografové fotí více snímků?",
+      "options": ["Aby spotřebovali kartu", "Protože jedna fotka nefunguje", "Aby vybrali nejlepší fotografii"],
+      "correct": 2
+    },
+    {
+      "id": 24,
+      "question": "Jak se nazývá fotografie zvířat v přírodě?",
+      "options": ["Architektura", "Wildlife fotografie", "Portrét"],
+      "correct": 1
+    },
+    {
+      "id": 25,
+      "question": "Co znamená upravit fotografii?",
+      "options": ["Vyhodit ji", "Přestat ji zobrazovat", "Změnit například jas nebo barvy"],
+      "correct": 2
+    },
+    {
+      "id": 26,
+      "question": "Co je hlavní objekt fotografie?",
+      "options": ["To, na co se má divák zaměřit", "Nejmenší věc na fotce", "Okraj fotografie"],
+      "correct": 0
+    },
+    {
+      "id": 27,
+      "question": "Co je fotoaparát v mobilu?",
+      "options": ["Pouze záznamník zvuku", "Malý digitální fotoaparát", "Není fotoaparát"],
+      "correct": 1
+    },
+    {
+      "id": 28,
+      "question": "Co dělá fotograf?",
+      "options": ["Maluje obrazy", "Natáčí pouze filmy", "Vytváří fotografie"],
+      "correct": 2
+    },
+    {
+      "id": 29,
+      "question": "Může být fotografie umění?",
+      "options": ["Ano", "Ne", "Jen černobílá"],
+      "correct": 0
+    },
+    {
+      "id": 30,
+      "question": "Co je nejdůležitější pro dobrou fotografii?",
+      "options": ["Největší fotoaparát", "Nápad a dobré využití světla", "Nejdražší technika"],
+      "correct": 1
+    },
+    {
+      "id": 31,
+      "question": "Co znamená zkratka foto?",
+      "options": ["Zvuk", "Světlo", "Rychlost"],
+      "correct": 1
+    },
+    {
+      "id": 32,
+      "question": "Co fotograf používá k uložení fotek?",
+      "options": ["Sluchátka", "Mikrofon", "Paměťovou kartu"],
+      "correct": 2
+    },
+    {
+      "id": 33,
+      "question": "Jak se říká obrázku vytvořenému fotoaparátem?",
+      "options": ["Animace", "Fotografie", "Písnička"],
+      "correct": 1
+    },
+    {
+      "id": 34,
+      "question": "Co znamená tlačítko spouště na fotoaparátu?",
+      "options": ["Změní baterii", "Vypne internet", "Pořídí fotografii"],
+      "correct": 2
+    },
+    {
+      "id": 35,
+      "question": "Co je digitální fotografie?",
+      "options": ["Zvuková nahrávka", "Fotografie uložená jako soubor", "Kresba tužkou"],
+      "correct": 1
+    },
+    {
+      "id": 36,
+      "question": "Co může pokazit fotografii?",
+      "options": ["Zajímavý nápad", "Dobré světlo", "Špatné zaostření"],
+      "correct": 2
+    },
+    {
+      "id": 37,
+      "question": "Jak držíme fotoaparát při focení?",
+      "options": ["Stabilně", "Zavřený v tašce", "Ve vodě"],
+      "correct": 0
+    },
+    {
+      "id": 38,
+      "question": "Co je pozadí fotografie?",
+      "options": ["Baterie", "To, co je za hlavním objektem", "Tlačítko fotoaparátu"],
+      "correct": 1
+    },
+    {
+      "id": 39,
+      "question": "Co může změnit barvy fotografie?",
+      "options": ["Úprava nebo filtr", "Paměťová karta", "Vypnutí fotoaparátu"],
+      "correct": 0
+    },
+    {
+      "id": 40,
+      "question": "Jaký druh fotografie ukazuje budovy?",
+      "options": ["Selfie", "Architektonická fotografie", "Portrét"],
+      "correct": 1
+    },
+    {
+      "id": 41,
+      "question": "Co je makrofotografie?",
+      "options": ["Fotografie malých detailů zblízka", "Fotka celé planety", "Fotka bez světla"],
+      "correct": 0
+    },
+    {
+      "id": 42,
+      "question": "Co fotograf nastavuje při focení?",
+      "options": ["Teplotu místnosti", "Například ostrost a světlo", "Hlasitost hudby"],
+      "correct": 1
+    },
+    {
+      "id": 43,
+      "question": "Co je fotoalbum?",
+      "options": ["Typ baterie", "Část objektivu", "Sbírka fotografií"],
+      "correct": 2
+    },
+    {
+      "id": 44,
+      "question": "Proč fotografové používají světlo?",
+      "options": ["Aby byl obraz viditelný", "Aby byl těžší", "Aby fotoaparát zpíval"],
+      "correct": 0
+    },
+    {
+      "id": 45,
+      "question": "Co je fotografie jídla?",
+      "options": ["Fotografie auta", "Fotografie zaměřená na pokrmy", "Fotografie domu"],
+      "correct": 1
+    },
+    {
+      "id": 46,
+      "question": "Co znamená sdílet fotografii?",
+      "options": ["Zničit kartu", "Ukázat ji ostatním", "Smazat fotoaparát"],
+      "correct": 1
+    },
+    {
+      "id": 47,
+      "question": "Co je fotoaparát?",
+      "options": ["Druh televize", "Hudební nástroj", "Zařízení pro vytváření fotografií"],
+      "correct": 2
+    },
+    {
+      "id": 48,
+      "question": "Co může fotograf vyfotit?",
+      "options": ["Pouze zvuk", "Lidi, zvířata i přírodu", "Pouze čísla"],
+      "correct": 1
+    },
+    {
+      "id": 49,
+      "question": "Co znamená barevná fotografie?",
+      "options": ["Fotografie pouze černá", "Fotografie s různými barvami", "Fotografie bez obrazu"],
+      "correct": 1
+    },
+    {
+      "id": 50,
+      "question": "Co pomáhá udělat lepší fotografii?",
+      "options": ["Zavřený objektiv", "Dobré světlo a nápad", "Rozbitý fotoaparát"],
+      "correct": 1
+    }
+  ]
+}
